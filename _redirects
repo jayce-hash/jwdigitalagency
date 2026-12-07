@@ -10,3 +10,15 @@
 /web-design-for-bakeries        /services  301
 /web-design-for-cafes           /services  301
 /web-design-for-interior-designers  /services  301
+
+# Retired public client/payment routes
+/pay /contact 301!
+/pay.html /contact 301!
+/pay/ /contact 301!
+/portal /contact 301!
+/portal.html /contact 301!
+/portal/ /contact 301!
+/onboarding /contact 301!
+/onboarding.html /contact 301!
+/onboarding/ /contact 301!
+/.netlify/functions/create-payment-intent /contact 301!

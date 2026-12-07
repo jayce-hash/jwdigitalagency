@@ -13,3 +13,6 @@ Deploy the contents of this directory as the Netlify publish root. Existing clea
 
 ## SEO expansion (December 7, 2026)
 Nine distinct service pages, metadata, organization/service/breadcrumb JSON-LD, internal links, WebP portfolio images, image dimensions and 18-URL sitemap. Existing clean URLs and legacy redirects retained. Formspree receives explicit landing source and UTM parameters if provided on contact URL; successful submissions push a generate_lead event to dataLayer. No analytics provider or measurement ID is configured, so analytics reporting requires a separately configured tag and appropriate privacy disclosure. No ranking guarantees. Verify live URLs, redirects, form submissions and page rendering after deployment.
+
+## Final inquiry-only update
+Starting prices added on service pages; agency and public-sector work remains custom quoted. Public portal, payment and onboarding pages removed and redirected to contact; payment function removed. Inquiries retain Formspree and source tracking. Updated prospective terms and privacy wording to reflect private invoices; review with counsel. Earlier agreements unaffected. All 18 sitemap URLs retained. Verify live deployment and submit a real test inquiry. Disable any legacy payment links or SteinHQ access at their providers separately.
