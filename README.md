@@ -9,3 +9,7 @@ Deploy the contents of this directory as the Netlify publish root. Existing clea
 - Legacy public intake and direct checkout were replaced with direct support/invoice requests; the previous payment-intent endpoint returns 410. Confirm no active payment/onboarding links depend on the old flow. Use project-specific Stripe invoices or payment links.
 - Existing legal terms retained for historical purchases; review with appropriate counsel for the new proposal-based model. Privacy text adjusted to remove outdated portal claims.
 - No live deployment or third-party configuration changes have been made.
+
+
+## SEO expansion (December 7, 2026)
+Nine distinct service pages, metadata, organization/service/breadcrumb JSON-LD, internal links, WebP portfolio images, image dimensions and 18-URL sitemap. Existing clean URLs and legacy redirects retained. Formspree receives explicit landing source and UTM parameters if provided on contact URL; successful submissions push a generate_lead event to dataLayer. No analytics provider or measurement ID is configured, so analytics reporting requires a separately configured tag and appropriate privacy disclosure. No ranking guarantees. Verify live URLs, redirects, form submissions and page rendering after deployment.
